@@ -91,13 +91,13 @@ The following KPI values are displayed in the Power BI dashboard:
 ```text
 Financial-Performance-Analysis-Dashboard/
 │
-├── Financial_Performance_Analysis.xlsx
+├── Financial_Performance_Analysis.pbix
 │
-├── Financial_Performance_Dashboard.pbix
+├── Financial_Performance_Dashboard.xlsx
 │
-├── Dashboard_Screenshot.png
+├── README.md
 │
-└── README.md
+└── Dashboard_Screenshot.png
 ```
 
 *The file names above represent the recommended repository organisation. Adjust them if your uploaded filenames differ.*
